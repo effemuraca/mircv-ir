@@ -1,0 +1,8 @@
+# Ignore the data and indices
+download/
+*.pickle
+*.pkl
+*.tsv
+*.txt
+__pycache__/
+.ipynb_checkpoints/
