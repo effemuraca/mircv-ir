@@ -6,3 +6,5 @@ download/
 *.txt
 __pycache__/
 .ipynb_checkpoints/
+!*pass.txt
+!msmarco-test*
