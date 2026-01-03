@@ -4,6 +4,7 @@ results/
 *.pickle
 *.pkl
 *.tsv
+*.tsv.gz
 *.txt
 *.gz
 __pycache__/
