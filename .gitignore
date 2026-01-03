@@ -5,6 +5,7 @@ results/
 *.pkl
 *.tsv
 *.txt
+*.gz
 __pycache__/
 .ipynb_checkpoints/
 !*pass.txt
