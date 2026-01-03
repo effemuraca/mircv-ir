@@ -7,6 +7,8 @@ results/
 *.tsv.gz
 *.txt
 *.gz
+pt_indexes/*
+pt_indexes_v2/*
 __pycache__/
 .ipynb_checkpoints/
 !*pass.txt
