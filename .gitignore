@@ -7,9 +7,11 @@ results/
 *.tsv.gz
 *.txt
 *.gz
+*.zip
 pt_indexes/*
 pt_indexes_v2/*
 __pycache__/
 .ipynb_checkpoints/
+var/*
 !*pass.txt
 !msmarco-test*
