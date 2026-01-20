@@ -8,6 +8,7 @@ results/
 *.txt
 *.gz
 *.zip
+*.json
 pt_indexes/*
 pt_indexes_v2/*
 __pycache__/
